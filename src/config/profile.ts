@@ -51,8 +51,8 @@ export const profile = {
     button: "Conversar pelo WhatsApp",
   },
   seo: {
-    title: "André Martins | Psicanálise",
-    description: "Conheça o trabalho e a abordagem de André Martins. Perfil demonstrativo.",
+    title: "Paulo Henrique Máximo | Psicanálise",
+    description: "Conheça o trabalho e a abordagem de Paulo Henrique Máximo. Perfil demonstrativo.",
   },
 };
 
