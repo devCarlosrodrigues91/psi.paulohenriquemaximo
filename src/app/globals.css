@@ -1116,3 +1116,481 @@ section h2,
     padding-bottom: 75px;
   }
 }
+
+/* =========================================
+   REFINAMENTO MOBILE | VERSÃO 2.0
+   Preserva integralmente o desktop
+========================================= */
+
+@media (max-width: 800px) {
+
+  /* CABEÇALHO */
+
+  .site-header {
+    padding: 20px 6vw;
+    min-height: 80px;
+  }
+
+  .brand {
+    max-width: calc(100% - 65px);
+    line-height: 1.4;
+  }
+
+  .menu-toggle {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mobile-nav {
+    top: 76px;
+    right: 6vw;
+    min-width: 190px;
+    padding: 24px;
+    gap: 22px;
+  }
+
+  .mobile-nav a {
+    font-size: 14px;
+    padding: 4px 0;
+  }
+
+  /* HERO */
+
+  .hero {
+    min-height: 100svh;
+    padding: 130px 7vw 100px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 520px;
+    padding: 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.8rem, 11vw, 4rem);
+    line-height: 0.98;
+    margin: 24px 0 20px;
+  }
+
+  .hero-copy p {
+    font-size: clamp(1.1rem, 4.5vw, 1.35rem);
+    line-height: 1.5;
+    margin: 24px auto 30px;
+  }
+
+  .hero-bottom {
+    bottom: 22px;
+    left: 7vw;
+    right: 7vw;
+  }
+
+  /* FAIXAS FOTOGRÁFICAS */
+
+  .gallery-band {
+    height: 190px;
+    background-position: center;
+  }
+
+  .gallery-label {
+    left: 7vw;
+    bottom: 25px;
+    font-size: 9px;
+    letter-spacing: 0.22em;
+  }
+
+  /* ESTRUTURA DAS SEÇÕES */
+
+  .section-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+    width: 100%;
+  }
+
+  .section-about,
+  .section-approach,
+  .topics,
+  .sessions,
+  .reflection,
+  .contact {
+    padding: 76px 7vw;
+  }
+
+  .section-number {
+    font-size: 9px;
+    margin-bottom: 22px;
+  }
+
+  section h2,
+  .reflection h2,
+  .contact h2 {
+    font-size: clamp(2.4rem, 9vw, 3.4rem);
+    line-height: 1.08;
+  }
+
+  .section-text {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .lead {
+    font-size: clamp(1.3rem, 4.8vw, 1.55rem);
+    line-height: 1.48;
+    margin-bottom: 24px;
+  }
+
+  /* QUEM SOU */
+
+  .section-about {
+    min-height: auto;
+  }
+
+  .about-background {
+    background-position: center center;
+    background-size: cover;
+  }
+
+  .section-about::after {
+    background: linear-gradient(
+      180deg,
+      rgba(17, 24, 23, 0.76) 0%,
+      rgba(17, 24, 23, 0.82) 55%,
+      rgba(17, 24, 23, 0.90) 100%
+    );
+  }
+
+  .credentials {
+    margin-top: 30px;
+    gap: 16px;
+  }
+
+  .credentials div {
+    gap: 14px;
+    font-size: 12px;
+  }
+
+  /* ABORDAGEM */
+
+  .section-approach {
+    min-height: auto;
+  }
+
+  .section-approach blockquote {
+    margin-top: 35px;
+    padding-left: 20px;
+    font-size: 1.25rem;
+    line-height: 1.5;
+  }
+
+  /* TEMAS */
+
+  .topics-head {
+    margin-bottom: 38px;
+  }
+
+  .topic {
+    grid-template-columns: 28px minmax(0, 1fr) 18px;
+    gap: 12px;
+    padding: 25px 0;
+  }
+
+  .topic h3 {
+    font-size: 1.4rem;
+    line-height: 1.2;
+  }
+
+  .topic p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .topic svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  /* ATENDIMENTO */
+
+  .sessions {
+    min-height: auto;
+  }
+
+  .session-details {
+    gap: 20px;
+  }
+
+  .session-details > div {
+    gap: 9px;
+    padding-bottom: 17px;
+  }
+
+  .session-details strong {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* REFLEXÃO */
+
+  .reflection p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+
+  /* CONTATO */
+
+  .contact > p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+
+  .footer-bottom {
+    margin-top: 65px;
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  /* WHATSAPP FLUTUANTE */
+
+  .floating-whatsapp {
+    right: 14px;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    padding: 12px 17px;
+    min-height: 48px;
+    gap: 8px;
+    font-size: 12px;
+    z-index: 100;
+  }
+}
+
+/* =========================================
+   AJUSTES FINOS | CELULARES ATÉ 480PX
+========================================= */
+
+@media (max-width: 480px) {
+
+  .hero {
+    padding: 120px 6vw 95px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.75rem, 11.5vw, 3.15rem);
+    letter-spacing: -0.045em;
+  }
+
+  .eyebrow {
+    font-size: 8px;
+    letter-spacing: 0.23em;
+  }
+
+  .hero-copy p {
+    font-size: 1.08rem;
+    line-height: 1.5;
+  }
+
+  .button {
+    padding: 14px 18px;
+    font-size: 12px;
+  }
+
+  .gallery-band {
+    height: 180px;
+  }
+
+  .section-about,
+  .section-approach,
+  .topics,
+  .sessions,
+  .reflection,
+  .contact {
+    padding: 72px 6vw;
+  }
+
+  section h2,
+  .reflection h2,
+  .contact h2 {
+    font-size: clamp(2.35rem, 9.5vw, 3rem);
+  }
+
+  .lead {
+    font-size: 1.3rem;
+    line-height: 1.48;
+  }
+
+  .section-grid {
+    gap: 30px;
+  }
+
+  .topic {
+    grid-template-columns: 24px minmax(0, 1fr) 16px;
+    gap: 10px;
+  }
+
+  .topic h3 {
+    font-size: 1.3rem;
+  }
+
+  .floating-whatsapp {
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    padding: 11px 15px;
+    min-height: 46px;
+  }
+}
+
+/* =========================================
+   HERO MOBILE | REFINAMENTO FINAL
+========================================= */
+
+@media (max-width: 800px) {
+
+  .hero {
+    min-height: 100svh;
+    padding: 115px 6vw 105px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 480px;
+    padding: 0;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.7rem, 10.5vw, 3.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.05em;
+    margin: 22px 0 18px;
+  }
+
+  .profession {
+    padding-top: 13px;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+  }
+
+  .hero-copy p {
+    max-width: 390px;
+    font-size: 1.12rem;
+    line-height: 1.5;
+    margin: 24px auto 30px;
+  }
+
+  .hero .button-outline {
+    min-height: 58px;
+    padding: 15px 25px;
+  }
+
+  .hero-bottom {
+    bottom: 23px;
+    left: 7vw;
+    right: 7vw;
+    font-size: 8px;
+    letter-spacing: 0.17em;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .hero {
+    padding: 110px 6vw 100px;
+  }
+
+  .hero h1 {
+    font-size: 2.85rem;
+    line-height: 0.98;
+  }
+
+  .hero-copy p {
+    max-width: 340px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+  }
+
+  .hero-bottom {
+    font-size: 7px;
+  }
+}
+
+/* =========================================
+   HERO MOBILE | REFINAMENTO FINAL
+========================================= */
+
+@media (max-width: 800px) {
+
+  .hero {
+    min-height: 100svh;
+    padding: 115px 6vw 105px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 480px;
+    padding: 0;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.7rem, 10.5vw, 3.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.05em;
+    margin: 22px 0 18px;
+  }
+
+  .profession {
+    padding-top: 13px;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+  }
+
+  .hero-copy p {
+    max-width: 390px;
+    font-size: 1.12rem;
+    line-height: 1.5;
+    margin: 24px auto 30px;
+  }
+
+  .hero .button-outline {
+    min-height: 58px;
+    padding: 15px 25px;
+  }
+
+  .hero-bottom {
+    bottom: 23px;
+    left: 7vw;
+    right: 7vw;
+    font-size: 8px;
+    letter-spacing: 0.17em;
+  }
+}
+@media (max-width: 480px) {
+
+  .hero {
+    padding: 110px 6vw 100px;
+  }
+
+  .hero h1 {
+    font-size: 2.85rem;
+    line-height: 0.98;
+  }
+
+  .hero-copy p {
+    max-width: 340px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+  }
+
+  .hero-bottom {
+    font-size: 7px;
+  }
+}
