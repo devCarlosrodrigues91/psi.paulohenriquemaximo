@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
 
 /* =========================================
@@ -11,7 +10,6 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 90px;
 }
 
 body {
@@ -51,7 +49,7 @@ img {
   position: relative;
   width: 100%;
   min-height: 100vh;
-  overflow-x: clip;
+  overflow: clip;
 }
 
 /* =========================================
@@ -61,14 +59,14 @@ img {
 .background-fixed {
   position: fixed;
   inset: 0;
-  z-index: 0;
+  z-index: -1;
   pointer-events: none;
   overflow: hidden;
 }
 
 .background-photo {
   position: absolute;
-  inset: 0;
+  inset: -3%;
 
   background-size: cover;
   background-position: center;
@@ -85,13 +83,13 @@ img {
   background:
     linear-gradient(
       180deg,
-      rgba(8, 20, 20, 0.60) 0%,
-      rgba(8, 20, 20, 0.30) 20%,
-      rgba(8, 20, 20, 0.55) 50%,
-      rgba(8, 20, 20, 0.78) 100%
+      rgba(8, 20, 20, 0.55) 0%,
+      rgba(8, 20, 20, 0.28) 25%,
+      rgba(8, 20, 20, 0.45) 60%,
+      rgba(8, 20, 20, 0.72) 100%
     );
 
-  background-color: rgba(9, 24, 24, 0.30);
+  background-color: rgba(9, 24, 24, 0.25);
 }
 
 /* =========================================
@@ -156,13 +154,12 @@ img {
   padding: 8px;
 }
 
-.menu-toggle svg {
-  width: 24px;
-  height: 24px;
-}
+/* =========================================
+   MENU MOBILE
+========================================= */
 
 .mobile-nav {
-  position: absolute;
+  position: fixed;
   top: 80px;
   right: 5vw;
 
@@ -172,20 +169,18 @@ img {
 
   padding: 25px;
 
-  background: rgba(15, 25, 25, 0.96);
+  background: rgba(15, 25, 25, 0.97);
   border: 1px solid rgba(255, 255, 255, 0.1);
 
   z-index: 30;
 }
 
 .mobile-nav a {
-  font-size: 13px;
-  letter-spacing: 0.05em;
   transition: opacity 0.3s ease;
 }
 
 .mobile-nav a:hover {
-  opacity: 0.7;
+  opacity: 0.65;
 }
 
 /* =========================================
@@ -259,6 +254,10 @@ img {
   max-width: 490px;
 }
 
+/* =========================================
+   BOTÕES
+========================================= */
+
 .button {
   display: inline-flex;
   align-items: center;
@@ -271,6 +270,10 @@ img {
   transition: all 0.3s ease;
 }
 
+.button:hover {
+  transform: translateY(-2px);
+}
+
 .button-outline {
   border: 1px solid rgba(218, 187, 151, 0.55);
   background: rgba(15, 28, 28, 0.15);
@@ -280,6 +283,20 @@ img {
   background: rgba(201, 154, 104, 0.18);
   border-color: #c99a68;
 }
+
+.button-whatsapp {
+  background: #a17b58;
+  color: #fff;
+  border: 1px solid #a17b58;
+}
+
+.button-whatsapp:hover {
+  background: #896747;
+}
+
+/* =========================================
+   HERO BOTTOM
+========================================= */
 
 .hero-bottom {
   position: absolute;
@@ -325,14 +342,9 @@ img {
   background:
     linear-gradient(
       90deg,
-      rgba(10, 20, 20, 0.45),
-      transparent 50%,
-      rgba(10, 20, 20, 0.35)
-    ),
-    linear-gradient(
-      0deg,
       rgba(10, 20, 20, 0.35),
-      transparent 60%
+      transparent 50%,
+      rgba(10, 20, 20, 0.25)
     );
 }
 
@@ -360,6 +372,9 @@ img {
   gap: 8vw;
 
   align-items: start;
+
+  max-width: 1300px;
+  margin: 0 auto;
 }
 
 .section-number {
@@ -402,7 +417,7 @@ section h2,
 .note {
   font-size: 12px;
   line-height: 1.8;
-  opacity: 0.75;
+  opacity: 0.65;
 }
 
 /* =========================================
@@ -421,39 +436,33 @@ section h2,
   padding: 140px 9vw;
 }
 
-/* IMAGEM EXCLUSIVA DA SEÇÃO */
-
 .about-background {
   position: absolute;
   inset: 0;
 
-  z-index: -2;
+  z-index: 0;
 
-  background-size: cover;
-  background-position: center;
   background-repeat: no-repeat;
-
-  transform: scale(1.02);
+  background-position: center;
+  background-size: cover;
 
   pointer-events: none;
 }
 
-/* CAMADA DE CONTRASTE */
-
-.section-about::before {
+.section-about::after {
   content: "";
 
   position: absolute;
   inset: 0;
 
-  z-index: -1;
+  z-index: 1;
 
   background:
     linear-gradient(
       90deg,
-      rgba(10, 15, 15, 0.78) 0%,
-      rgba(10, 15, 15, 0.58) 45%,
-      rgba(10, 15, 15, 0.72) 100%
+      rgba(17, 24, 23, 0.70) 0%,
+      rgba(17, 24, 23, 0.55) 45%,
+      rgba(17, 24, 23, 0.72) 100%
     );
 
   pointer-events: none;
@@ -461,11 +470,15 @@ section h2,
 
 .section-about .section-grid {
   position: relative;
-  z-index: 1;
+  z-index: 2;
 }
 
 .section-about h2 {
   color: #f1e9df;
+}
+
+.section-about .section-number {
+  color: #c99a68;
 }
 
 .section-about .lead {
@@ -473,10 +486,8 @@ section h2,
 }
 
 .section-about .note {
-  color: rgba(241, 233, 223, 0.78);
+  color: #ddd4c9;
 }
-
-/* FORMAÇÃO */
 
 .credentials {
   margin-top: 45px;
@@ -493,7 +504,7 @@ section h2,
 
   padding-bottom: 18px;
 
-  border-bottom: 1px solid rgba(241, 233, 223, 0.22);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
 
   font-size: 13px;
   line-height: 1.6;
@@ -503,7 +514,6 @@ section h2,
   color: #c99a68;
   font-size: 10px;
   letter-spacing: 0.15em;
-  flex-shrink: 0;
 }
 
 /* =========================================
@@ -543,9 +553,6 @@ section h2,
 ========================================= */
 
 .topics {
-  position: relative;
-  z-index: 1;
-
   padding: 140px 9vw;
 
   background: #e9e1d5;
@@ -564,6 +571,9 @@ section h2,
 .topic-list {
   display: flex;
   flex-direction: column;
+
+  max-width: 1100px;
+  margin-left: auto;
 }
 
 .topic {
@@ -576,6 +586,10 @@ section h2,
   padding: 35px 0;
 
   border-top: 1px solid rgba(25, 23, 20, 0.2);
+}
+
+.topic:last-child {
+  border-bottom: 1px solid rgba(25, 23, 20, 0.2);
 }
 
 .topic > span {
@@ -696,6 +710,8 @@ section h2,
 
   background: #e9e1d5;
   color: #191714;
+
+  text-align: center;
 }
 
 .contact h2 {
@@ -709,21 +725,12 @@ section h2,
   font-size: 1.4rem;
   line-height: 1.7;
 
-  margin-bottom: 40px;
+  margin: 0 auto 40px;
 }
 
-.button-whatsapp {
-  background: #a17b58;
-  color: #fff;
-
-  border: 1px solid #a17b58;
-}
-
-.button-whatsapp:hover {
-  background: #896747;
-}
-
-/* RODAPÉ */
+/* =========================================
+   FOOTER
+========================================= */
 
 .footer-bottom {
   display: flex;
@@ -799,10 +806,6 @@ section h2,
     padding-right: 7vw;
   }
 }
-
-/* =========================================
-   TABLETS E CELULARES
-========================================= */
 
 @media (max-width: 800px) {
 
@@ -887,18 +890,18 @@ section h2,
     font-size: 1.6rem;
   }
 
-  /* FUNDO QUEM SOU */
+  /* QUEM SOU */
 
   .about-background {
-    background-position: center center;
+    background-position: center;
   }
 
-  .section-about::before {
+  .section-about::after {
     background:
       linear-gradient(
         180deg,
-        rgba(10, 15, 15, 0.65),
-        rgba(10, 15, 15, 0.78)
+        rgba(17, 24, 23, 0.72),
+        rgba(17, 24, 23, 0.85)
       );
   }
 
@@ -928,7 +931,7 @@ section h2,
 
   .footer-bottom {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     gap: 15px;
 
     margin-top: 80px;
@@ -1003,17 +1006,14 @@ section h2,
   .contact > p {
     font-size: 1.2rem;
   }
-
-  .credentials div {
-    gap: 14px;
-  }
 }
 
 /* =========================================
-   ACESSIBILIDADE
+   ACESSIBILIDADE: REDUÇÃO DE MOVIMENTO
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
   html {
     scroll-behavior: auto;
   }
@@ -1024,5 +1024,95 @@ section h2,
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* SOBRE */
+.section-about {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* ABORDAGEM */
+.section-approach {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* ATENDIMENTO */
+.sessions {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* MOBILE */
+@media (max-width: 800px) {
+  .section-about,
+  .section-approach,
+  .sessions {
+    min-height: auto;
+    display: block;
+  }
+}
+
+/* =========================================
+   AJUSTE DE POSICIONAMENTO DAS SEÇÕES
+========================================= */
+
+/* SOBRE */
+.section-about {
+  min-height: 100vh;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+/* ABORDAGEM */
+.section-approach {
+  min-height: 100vh;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+/* ATENDIMENTO */
+.sessions {
+  min-height: 100vh;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+/* =========================================
+   DESKTOP: EQUILÍBRIO VERTICAL
+========================================= */
+
+@media (min-width: 801px) {
+  .section-about,
+  .section-approach,
+  .sessions {
+    display: flex;
+    align-items: center;
+  }
+
+  .section-about .section-grid,
+  .section-approach .section-grid,
+  .sessions .section-grid {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 800px) {
+  .section-about,
+  .section-approach,
+  .sessions {
+    min-height: auto;
+    display: block;
+    padding-top: 75px;
+    padding-bottom: 75px;
   }
 }

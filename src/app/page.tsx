@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -8,6 +7,20 @@ import { profile } from "@/config/profile";
 const wa = `https://wa.me/${profile.contact.whatsapp}?text=${encodeURIComponent(
   profile.contact.message
 )}`;
+
+function navigateToSection(href: string) {
+  const target = document.getElementById(href.replace("#", ""));
+
+  if (!target) return;
+
+  const targetPosition =
+    target.getBoundingClientRect().top + window.scrollY;
+
+  window.scrollTo({
+    top: targetPosition + 20,
+    behavior: "smooth",
+  });
+}
 
 function GalleryBand({
   image,
@@ -40,7 +53,7 @@ export default function Home() {
     <main className="page-container">
 
       {/* BACKGROUND GLOBAL */}
-      <div className="background-fixed">
+      <div className="background-fixed" aria-hidden="true">
         <div
           className="background-photo"
           style={{
@@ -57,9 +70,16 @@ export default function Home() {
           <small>{profile.identity.title}</small>
         </a>
 
-        <nav className="desktop-nav">
+        <nav className="desktop-nav" aria-label="Navegação principal">
           {nav.map(([label, href]) => (
-            <a key={label} href={href}>
+            <a
+              key={label}
+              href={href}
+              onClick={(e) => {
+                e.preventDefault();
+                navigateToSection(href);
+              }}
+            >
               {label}
             </a>
           ))}
@@ -77,12 +97,16 @@ export default function Home() {
 
       {/* MENU MOBILE */}
       {menuOpen && (
-        <nav className="mobile-nav">
+        <nav className="mobile-nav" aria-label="Navegação mobile">
           {nav.map(([label, href]) => (
             <a
               key={label}
               href={href}
-              onClick={() => setMenuOpen(false)}
+              onClick={(e) => {
+                e.preventDefault();
+                setMenuOpen(false);
+                navigateToSection(href);
+              }}
             >
               {label}
             </a>
@@ -112,7 +136,19 @@ export default function Home() {
 
           <p>{profile.identity.slogan}</p>
 
-          <a className="button button-outline" href="#sobre">
+          {/* BOTÃO HERO ORIGINAL, PRESERVADO */}
+          <a
+            className="button button-outline"
+            href="#sobre"
+            onClick={(e) => {
+              e.preventDefault();
+
+              document.getElementById("sobre")?.scrollIntoView({
+                behavior: "smooth",
+                block: "center",
+              });
+            }}
+          >
             {profile.identity.heroCta}
             <ArrowDown size={16} />
           </a>
@@ -130,7 +166,6 @@ export default function Home() {
         id="sobre"
         data-gallery="0"
       >
-        {/* FOTOGRAFIA DE FUNDO DA SEÇÃO */}
         <div
           className="about-background"
           style={{
