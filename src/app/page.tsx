@@ -1,398 +1,369 @@
 "use client";
 
-import { useState } from "react";
-import { ArrowDown, ArrowUpRight, Menu, X } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
+import { ArrowUpRight, Instagram, Menu, X } from "lucide-react";
 import { profile } from "@/config/profile";
 
-const wa = `https://wa.me/${profile.contact.whatsapp}?text=${encodeURIComponent(
-  profile.contact.message
+const whatsappUrl = `https://wa.me/${profile.contact.whatsapp}?text=${encodeURIComponent(
+  profile.contact.message,
 )}`;
 
-function navigateToSection(href: string) {
-  const target = document.getElementById(href.replace("#", ""));
-
-  if (!target) return;
-
-  const targetPosition =
-    target.getBoundingClientRect().top + window.scrollY;
-
-  window.scrollTo({
-    top: targetPosition + 20,
-    behavior: "smooth",
-  });
-}
-
-function GalleryBand({
-  image,
-  label,
-}: {
-  image: string;
-  label: string;
-}) {
-  return (
-    <div
-      className="gallery-band"
-      aria-label={label}
-      style={{ backgroundImage: `url("${image}")` }}
-    >
-      <span className="gallery-label">{label}</span>
-    </div>
-  );
-}
+const navigation = [
+  { label: "Apresentação principal", href: "#apresentacao" },
+  { label: "Sobre mim", href: "#sobre-mim" },
+  { label: "Minha formação", href: "#formacao" },
+  { label: "Como a psicanálise pode ajudar?", href: "#como-ajuda" },
+  { label: "Atendimento para adultos", href: "#adultos" },
+  { label: "Atendimento para casais", href: "#casais" },
+  { label: "Atendimento online", href: "#atendimento-online" },
+  { label: "Entre em contato", href: "#contato" },
+  { label: "Rodapé", href: "#rodape" },
+];
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuRootRef = useRef<HTMLDivElement>(null);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
 
-  const nav = [
-    ["Sobre", "#sobre"],
-    ["Abordagem", "#abordagem"],
-    ["Atendimento", "#atendimento"],
-  ];
+  useEffect(() => {
+    if (!menuOpen) return;
+
+    function closeOnEscape(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    }
+
+    function closeOnOutsidePointer(event: PointerEvent) {
+      if (!menuRootRef.current?.contains(event.target as Node)) {
+        setMenuOpen(false);
+      }
+    }
+
+    window.addEventListener("keydown", closeOnEscape);
+    document.addEventListener("pointerdown", closeOnOutsidePointer);
+    return () => {
+      window.removeEventListener("keydown", closeOnEscape);
+      document.removeEventListener("pointerdown", closeOnOutsidePointer);
+    };
+  }, [menuOpen]);
 
   return (
     <main className="page-container">
-
-      {/* BACKGROUND GLOBAL */}
       <div className="background-fixed" aria-hidden="true">
         <div
           className="background-photo"
-          style={{
-            backgroundImage: `url("${profile.images.background}")`,
-          }}
+          style={{ backgroundImage: `url("${profile.images.background}")` }}
         />
         <div className="background-shade" />
       </div>
 
-      {/* CABEÇALHO */}
       <header className="site-header">
-        <a className="brand" href="#top">
+        <a className="brand" href="#apresentacao">
           {profile.identity.name}
           <small>{profile.identity.title}</small>
         </a>
 
-        <nav className="desktop-nav" aria-label="Navegação principal">
-          {nav.map(([label, href]) => (
-            <a
-              key={label}
-              href={href}
-              onClick={(e) => {
-                e.preventDefault();
-                navigateToSection(href);
-              }}
-            >
-              {label}
-            </a>
-          ))}
-        </nav>
+        <div className="site-menu" ref={menuRootRef}>
+          <button
+            className="menu-toggle"
+            type="button"
+            ref={menuButtonRef}
+            onClick={() => setMenuOpen((open) => !open)}
+            aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
+            aria-expanded={menuOpen}
+            aria-controls="site-navigation"
+          >
+            <span>MENU</span>
+            {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+          </button>
 
-        <button
-          className="menu-toggle"
-          onClick={() => setMenuOpen((prev) => !prev)}
-          aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
-          aria-expanded={menuOpen}
-        >
-          {menuOpen ? <X /> : <Menu />}
-        </button>
+          <nav
+            className="menu-panel"
+            id="site-navigation"
+            aria-label="Navegação principal"
+            hidden={!menuOpen}
+          >
+            <ol className="menu-list">
+              {navigation.map(({ label, href }, index) => (
+                <li key={href}>
+                  <a href={href} onClick={() => setMenuOpen(false)}>
+                    <span className="menu-index">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                    <span>{label}</span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        </div>
       </header>
 
-      {/* MENU MOBILE */}
-      {menuOpen && (
-        <nav className="mobile-nav" aria-label="Navegação mobile">
-          {nav.map(([label, href]) => (
+      <section
+        className="hero"
+        id="apresentacao"
+        aria-labelledby="presentation-title"
+      >
+        <div className="hero-layout">
+          <div className="hero-copy">
+            <span className="eyebrow">{profile.identity.eyebrow}</span>
+            <h1 id="presentation-title">{profile.identity.name}</h1>
+            <div className="profession">{profile.identity.title}</div>
+
+            <div className="hero-paragraphs">
+              {profile.presentation.paragraphs.map((paragraph, index) => (
+                <p
+                  className={index === 0 ? "hero-paragraph hero-lead" : "hero-paragraph"}
+                  key={paragraph}
+                >
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+
             <a
-              key={label}
-              href={href}
-              onClick={(e) => {
-                e.preventDefault();
-                setMenuOpen(false);
-                navigateToSection(href);
-              }}
+              className="button button-outline"
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              {label}
+              {profile.presentation.cta}
+              <ArrowUpRight size={16} aria-hidden="true" />
             </a>
-          ))}
-        </nav>
-      )}
-
-      {/* HERO */}
-      <section className="hero" id="top">
-        <div className="hero-copy">
-          <span className="eyebrow">
-            {profile.identity.eyebrow}
-          </span>
-
-          <h1>
-            {profile.identity.name.split(" ")[0]}
-            <br />
-            {profile.identity.name
-              .split(" ")
-              .slice(1)
-              .join(" ")}
-          </h1>
-
-          <div className="profession">
-            {profile.identity.title}
           </div>
 
-          <p>{profile.identity.slogan}</p>
-
-          {/* BOTÃO HERO ORIGINAL, PRESERVADO */}
-          <a
-            className="button button-outline"
-            href="#sobre"
-            onClick={(e) => {
-              e.preventDefault();
-
-              document.getElementById("sobre")?.scrollIntoView({
-                behavior: "smooth",
-                block: "center",
-              });
-            }}
-          >
-            {profile.identity.heroCta}
-            <ArrowDown size={16} />
-          </a>
+          <figure className="hero-portrait">
+            <Image
+              src={profile.images.presentation}
+              alt=""
+              width={3701}
+              height={5551}
+              priority
+              sizes="(max-width: 800px) 78vw, 36vw"
+            />
+          </figure>
         </div>
 
-        <div className="hero-bottom">
-          <span>01 / 07</span>
+        <div className="hero-bottom" aria-hidden="true">
+          <span>01 / 09</span>
           <span>Role para explorar</span>
         </div>
       </section>
 
-      {/* SOBRE */}
       <section
-        className="section-paper section-about"
-        id="sobre"
-        data-gallery="0"
+        className="profile-section about-section"
+        id="sobre-mim"
+        aria-labelledby="about-title"
       >
-        <div
-          className="about-background"
-          style={{
-            backgroundImage: `url("${profile.images.gallery[0]}")`,
-          }}
-          aria-hidden="true"
-        />
+        <div className="about-layout">
+          <div className="about-copy">
+            <span className="section-number">02 / SOBRE MIM</span>
+            <h2 id="about-title">{profile.about.heading}</h2>
+            <p className="lead">{profile.about.copy}</p>
+            <p className="about-emphasis">{profile.about.emphasis}</p>
 
-        <div className="section-grid">
-          <div>
-            <span className="section-number">
-              01 / SOBRE
-            </span>
-
-            <h2>{profile.about.heading}</h2>
-          </div>
-
-          <div className="section-text">
-            <p className="lead">
-              {profile.about.copy}
-            </p>
-
-            <p className="note">
-              {profile.about.detail}
-            </p>
-
-            <div className="credentials">
-              {profile.education.map((item, i) => (
-                <div key={item}>
-                  <span>
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  {item}
-                </div>
+            <h3 className="subheading">Estudos</h3>
+            <ul className="study-list">
+              {profile.about.studies.map((study) => (
+                <li key={study}>{study}</li>
               ))}
-            </div>
+            </ul>
           </div>
+
+          <figure className="about-portrait">
+            <Image
+              src={profile.images.about}
+              alt=""
+              width={4000}
+              height={6000}
+              sizes="(max-width: 800px) 80vw, 32vw"
+            />
+          </figure>
         </div>
       </section>
 
-      {/* FAIXA FOTOGRÁFICA */}
-      <GalleryBand
-        image={profile.images.gallery[0]}
-        label="Um espaço de escuta"
-      />
-
-      {/* ABORDAGEM */}
       <section
-        className="section-dark section-approach"
-        id="abordagem"
+        className="profile-section formation-section"
+        id="formacao"
+        aria-labelledby="formation-title"
       >
-        <div className="section-grid">
-          <div>
-            <span className="section-number">
-              02 / ABORDAGEM
-            </span>
+        <div className="section-inner">
+          <span className="section-number">03 / MINHA FORMAÇÃO</span>
+          <h2 id="formation-title">{profile.formation.heading}</h2>
 
-            <h2>{profile.approach.heading}</h2>
-          </div>
-
-          <div className="section-text">
-            <p className="lead">
-              {profile.approach.copy}
-            </p>
-
-            <blockquote>
-              “Escutar também é abrir espaço para aquilo que
-              ainda não encontrou palavras.”
-            </blockquote>
-          </div>
-        </div>
-      </section>
-
-      {/* FAIXA FOTOGRÁFICA */}
-      <GalleryBand
-        image={profile.images.gallery[1]}
-        label="Tempo · Presença · Reflexão"
-      />
-
-      {/* TEMAS */}
-      <section className="section-paper topics">
-        <div className="topics-head">
-          <span className="section-number">
-            03 / TEMAS
-          </span>
-
-          <h2>
-            O que pode encontrar
-            <br />
-            espaço na escuta?
-          </h2>
-        </div>
-
-        <div className="topic-list">
-          {profile.topics.map((topic, i) => (
-            <article className="topic" key={topic.title}>
-              <span>
-                {String(i + 1).padStart(2, "0")}
-              </span>
-
-              <div>
-                <h3>{topic.title}</h3>
-                <p>{topic.copy}</p>
-              </div>
-
-              <ArrowUpRight />
-            </article>
-          ))}
-        </div>
-      </section>
-
-      {/* FAIXA FOTOGRÁFICA */}
-      <GalleryBand
-        image={profile.images.gallery[2]}
-        label="Um ambiente para estar presente"
-      />
-
-      {/* ATENDIMENTO */}
-      <section
-        className="section-dark sessions"
-        id="atendimento"
-      >
-        <div className="section-grid">
-          <div>
-            <span className="section-number">
-              04 / ATENDIMENTO
-            </span>
-
-            <h2>{profile.sessions.heading}</h2>
-          </div>
-
-          <div className="section-text">
-            <div className="session-details">
-              <div>
-                <span>Público</span>
-                <strong>
-                  {profile.sessions.audience}
-                </strong>
-              </div>
-
-              <div>
-                <span>Modalidades</span>
-                <strong>
-                  {profile.sessions.modalities.join(" · ")}
-                </strong>
-              </div>
-
-              <div>
-                <span>Duração</span>
-                <strong>
-                  {profile.sessions.duration}
-                </strong>
-              </div>
-
-              <div>
-                <span>Frequência</span>
-                <strong>
-                  {profile.sessions.frequency}
-                </strong>
-              </div>
-
-              <div>
-                <span>Localização</span>
-                <strong>
-                  {profile.sessions.location}
-                </strong>
-              </div>
+          <dl className="formation-details">
+            <div>
+              <dt>Formação</dt>
+              <dd>{profile.formation.degree}</dd>
             </div>
+            <div>
+              <dt>Instituição</dt>
+              <dd>{profile.formation.institution}</dd>
+            </div>
+            <div>
+              <dt>Carga horária</dt>
+              <dd>{profile.formation.workload}</dd>
+            </div>
+            <div>
+              <dt>Conclusão</dt>
+              <dd>{profile.formation.completed}</dd>
+            </div>
+          </dl>
+
+          <div className="curriculum">
+            <h3 className="subheading">{profile.formation.topicsHeading}</h3>
+            <ol className="curriculum-list">
+              {profile.formation.topics.map((topic) => (
+                <li key={topic}>{topic}</li>
+              ))}
+            </ol>
           </div>
         </div>
       </section>
 
-      {/* REFLEXÃO */}
-      <section className="reflection">
-        <span className="section-number">
-          05 / REFLEXÃO
-        </span>
-
-        <h2>{profile.reflection.heading}</h2>
-
-        <p>{profile.reflection.copy}</p>
+      <section
+        className="profile-section help-section"
+        id="como-ajuda"
+        aria-labelledby="help-title"
+      >
+        <div className="section-inner help-inner">
+          <span className="section-number">04 / PSICANÁLISE</span>
+          <h2 id="help-title">{profile.help.heading}</h2>
+          <div className="help-copy">
+            {profile.help.paragraphs.map((paragraph, index) => (
+              <p
+                className={index === 0 ? "help-lead" : undefined}
+                key={paragraph}
+              >
+                {paragraph}
+              </p>
+            ))}
+          </div>
+        </div>
       </section>
 
-      {/* CONTATO */}
-      <footer className="contact">
-        <span className="section-number">
-          06 / CONTATO
-        </span>
+      <section
+        className="profile-section adults-section"
+        id="adultos"
+        aria-labelledby="adults-title"
+      >
+        <div className="service-layout">
+          <div>
+            <span className="section-number">05 / ATENDIMENTO</span>
+            <h2 id="adults-title">{profile.adultCare.heading}</h2>
+          </div>
+          <ul className="service-list">
+            {profile.adultCare.topics.map((topic) => (
+              <li key={topic}>{topic}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
-        <h2>Vamos conversar?</h2>
+      <section
+        className="profile-section couples-section"
+        id="casais"
+        aria-labelledby="couples-title"
+      >
+        <div className="service-layout">
+          <div>
+            <span className="section-number">06 / ATENDIMENTO</span>
+            <h2 id="couples-title">{profile.couplesCare.heading}</h2>
+          </div>
+          <ul className="service-list">
+            {profile.couplesCare.topics.map((topic) => (
+              <li key={topic}>{topic}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
-        <p>
-          Se deseja conhecer melhor o trabalho ou obter
-          informações sobre o atendimento, entre em contato.
-        </p>
+      <section
+        className="profile-section online-section"
+        id="atendimento-online"
+        aria-labelledby="online-title"
+      >
+        <div className="section-inner online-inner">
+          <span className="section-number">07 / MODALIDADE</span>
+          <h2 id="online-title">{profile.onlineCare.heading}</h2>
+          <dl className="online-details">
+            <div>
+              <dt>Público e modalidade</dt>
+              <dd>{profile.onlineCare.audience}</dd>
+            </div>
+            <div>
+              <dt>Atendimento</dt>
+              <dd>{profile.onlineCare.privacy}</dd>
+            </div>
+            <div>
+              <dt>Localização profissional</dt>
+              <dd>{profile.onlineCare.location}</dd>
+            </div>
+            <div>
+              <dt>Informações e agendamento</dt>
+              <dd>{profile.onlineCare.scheduling}</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
 
+      <section
+        className="contact profile-section"
+        id="contato"
+        aria-labelledby="contact-title"
+      >
+        <span className="section-number">08 / CONTATO</span>
+        <h2 id="contact-title">{profile.contact.heading}</h2>
         <a
           className="button button-whatsapp"
-          href={wa}
+          href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
         >
-          {profile.contact.button}
-          <ArrowUpRight size={18} />
+          {profile.contact.cta}
+          <ArrowUpRight size={18} aria-hidden="true" />
         </a>
+      </section>
 
+      <footer className="profile-footer" id="rodape">
+        <span className="section-number">09 / RODAPÉ</span>
+        <div className="footer-main">
+          <div className="footer-identity">
+            <strong>{profile.identity.name}</strong>
+            <span>{profile.identity.title}</span>
+          </div>
+          <div className="footer-details">
+            <span>Atendimento online para adultos e casais.</span>
+            <span>{profile.onlineCare.location}</span>
+            <a
+              href={profile.footer.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Instagram size={16} aria-hidden="true" />
+              {profile.footer.instagramHandle}
+              <ArrowUpRight size={14} aria-hidden="true" />
+            </a>
+          </div>
+        </div>
         <div className="footer-bottom">
-          <span>
-            {profile.identity.name} · {profile.identity.title}
-          </span>
-
-          <span>Perfil demonstrativo</span>
+          <span>{profile.footer.rights}</span>
         </div>
       </footer>
 
-      {/* WHATSAPP FLUTUANTE */}
       <a
         className="floating-whatsapp"
-        href={wa}
+        href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Contato pelo WhatsApp"
       >
         WhatsApp
-        <ArrowUpRight size={16} />
+        <ArrowUpRight size={16} aria-hidden="true" />
       </a>
-
     </main>
   );
 }
