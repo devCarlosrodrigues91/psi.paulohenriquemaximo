@@ -16,7 +16,7 @@ export const profile = {
   },
   images: {
     background: "/images/profile/background/154600.jpg",
-    presentation: "/images/profile/professional/154605.jpg",
+    presentation: "/images/profile/background/FTBK.jpeg",
     about: "/images/profile/professional/154606.jpg",
   },
   about: {

@@ -1925,14 +1925,14 @@ section h2,
 }
 
 .background-photo {
-  opacity: 0.2;
-  background-position: center 28%;
+  opacity: 0.8;
+  background-position: center 7%;
 }
 
 .background-shade {
   background:
-    linear-gradient(180deg, rgba(9, 17, 16, 0.76), rgba(9, 17, 16, 0.92)),
-    rgba(9, 17, 16, 0.45);
+    linear-gradient(180deg, rgba(9, 17, 16, 0.38), rgba(9, 17, 16, 0.62)),
+    rgba(9, 17, 16, 0.2);
 }
 
 @media (max-width: 1000px) and (min-width: 801px) {
