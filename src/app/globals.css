@@ -15,7 +15,7 @@ html {
 body {
   margin: 0;
   padding: 0;
-  background: #111817;
+  background: #1118173b;
   color: #f1e9df;
   font-family: 'DM Sans', sans-serif;
   font-weight: 300;
@@ -1576,7 +1576,7 @@ section h2,
   width: 100%;
   margin: 0;
   overflow: hidden;
-  background: #27231e;
+  background: #27231e2f;
 }
 
 .hero-portrait {

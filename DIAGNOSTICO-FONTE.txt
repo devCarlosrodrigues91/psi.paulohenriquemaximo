@@ -1,0 +1,2347 @@
+﻿DIAGNOSTICO DOS ARQUIVOS-FONTE
+
+==================================================
+ARQUIVO: .github/copilot-instructions.md
+==================================================
+# InstruÃ§Ãµes permanentes | Projeto PÃ¡gina de Perfil
+
+Estas instruÃ§Ãµes sÃ£o a referÃªncia comum para todos os agentes que atuam neste repositÃ³rio.
+
+## 1. Objetivo do projeto
+
+Manter e evoluir uma pÃ¡gina de perfil profissional, com apresentaÃ§Ã£o clara, identidade visual consistente, navegaÃ§Ã£o funcional e boa experiÃªncia em computadores, tablets e celulares.
+
+O projeto existente deve ser tratado como uma aplicaÃ§Ã£o em evoluÃ§Ã£o. NÃ£o reconstruir a aplicaÃ§Ã£o do zero nem substituir sua estrutura sem uma necessidade tÃ©cnica comprovada e autorizaÃ§Ã£o.
+
+## 2. Regra de verificaÃ§Ã£o do ambiente
+
+Antes de qualquer tarefa tÃ©cnica:
+
+1. Confirme a raiz do projeto.
+2. Leia `package.json` e os arquivos de configuraÃ§Ã£o relevantes.
+3. Identifique as versÃµes reais de Next.js, React, TypeScript e ferramentas de estilo.
+4. Inspecione os componentes, estilos e recursos que serÃ£o afetados.
+5. Consulte `git status` antes de alteraÃ§Ãµes, preservando o trabalho preexistente.
+
+NÃ£o presuma versÃµes, bibliotecas, scripts, rotas, componentes, integraÃ§Ãµes ou funcionalidades. A estrutura real do repositÃ³rio prevalece sobre descriÃ§Ãµes antigas.
+
+## 3. PreservaÃ§Ã£o do projeto
+
+- Preserve funcionalidades, conteÃºdo aprovado, imagens, links e seÃ§Ãµes existentes.
+- FaÃ§a alteraÃ§Ãµes pequenas e localizadas sempre que possÃ­vel.
+- NÃ£o reescreva arquivos inteiros para resolver ajustes pontuais.
+- NÃ£o remova ou substitua conteÃºdo sem autorizaÃ§Ã£o.
+- NÃ£o altere arquivos fora do escopo solicitado.
+- NÃ£o introduza dados fictÃ­cios, depoimentos, qualificaÃ§Ãµes, certificaÃ§Ãµes ou alegaÃ§Ãµes profissionais.
+- NÃ£o invente funcionalidades ou integraÃ§Ãµes que nÃ£o existam.
+
+## 4. Identidade visual e experiÃªncia
+
+- Preserve a direÃ§Ã£o visual aprovada para o projeto.
+- Respeite a hierarquia visual, tipografia, paleta, espaÃ§amentos e composiÃ§Ã£o existentes.
+- Evite criar estilos duplicados ou regras CSS conflitantes.
+- Antes de alterar dimensÃµes, posicionamento ou enquadramento de imagens, identifique o elemento e a regra CSS responsÃ¡veis.
+- NÃ£o faÃ§a alteraÃ§Ãµes globais quando o problema estiver restrito a uma seÃ§Ã£o ou breakpoint.
+- Priorize legibilidade, contraste, consistÃªncia e navegaÃ§Ã£o intuitiva.
+- NÃ£o altere textos pÃºblicos sem que isso faÃ§a parte do pedido.
+
+## 5. Responsividade
+
+A pÃ¡gina deve ser verificada nos breakpoints relevantes para o layout real.
+
+Ao trabalhar em responsividade:
+- Verifique larguras mÃ³veis estreitas, celulares comuns, tablets e desktop.
+- Evite overflow horizontal, cortes, sobreposiÃ§Ãµes e espaÃ§os vazios involuntÃ¡rios.
+- Confira o enquadramento de imagens e a ordem dos elementos.
+- Verifique a primeira dobra e as transiÃ§Ãµes entre seÃ§Ãµes quando forem relevantes Ã  tarefa.
+- NÃ£o use apenas o desktop como evidÃªncia de que a pÃ¡gina estÃ¡ correta.
+- Registre as dimensÃµes e os mÃ©todos efetivamente usados nos testes.
+- NÃ£o declare validaÃ§Ã£o em aparelho fÃ­sico se ela nÃ£o aconteceu.
+
+## 6. Qualidade tÃ©cnica
+
+- Siga os padrÃµes e a arquitetura jÃ¡ adotados no repositÃ³rio.
+- Use componentes existentes antes de criar novos componentes equivalentes.
+- Mantenha TypeScript consistente com a configuraÃ§Ã£o do projeto.
+- Evite dependÃªncias novas sem justificativa tÃ©cnica.
+- Preserve semÃ¢ntica HTML e acessibilidade bÃ¡sica.
+- Garanta que links e botÃµes tenham finalidade e destino corretos.
+- Trate erros de forma adequada, sem esconder falhas.
+- NÃ£o desative verificaÃ§Ãµes, lint, TypeScript ou mecanismos de seguranÃ§a apenas para fazer a compilaÃ§Ã£o passar.
+
+## 7. SeguranÃ§a e privacidade
+
+- Nunca exponha chaves, tokens, senhas ou conteÃºdo de arquivos `.env`.
+- NÃ£o copie credenciais para cÃ³digo-fonte, logs, relatÃ³rios ou documentaÃ§Ã£o.
+- NÃ£o envie formulÃ¡rios, mensagens ou dados reais sem autorizaÃ§Ã£o.
+- NÃ£o adicione rastreamento, analytics ou integraÃ§Ãµes externas sem autorizaÃ§Ã£o.
+- NÃ£o presuma que o projeto possui backend, banco de dados, autenticaÃ§Ã£o ou Supabase. Confirme antes de qualquer trabalho relacionado.
+- NÃ£o altere configuraÃ§Ãµes de produÃ§Ã£o, domÃ­nio ou hospedagem sem autorizaÃ§Ã£o explÃ­cita.
+
+## 8. Processo de trabalho dos agentes
+
+Para cada tarefa, siga o fluxo:
+
+1. **Planner:** examina o estado atual, define escopo, riscos, critÃ©rios de aceitaÃ§Ã£o e testes.
+2. **Developer:** implementa somente o escopo autorizado.
+3. **QA:** verifica de forma independente os critÃ©rios, o funcionamento e possÃ­veis regressÃµes.
+4. **Developer:** corrige os problemas reportados, se necessÃ¡rio.
+5. **QA:** valida novamente as correÃ§Ãµes.
+6. **Auditor:** revisa seguranÃ§a, integridade, arquitetura, qualidade e limites do escopo.
+7. **Orchestrator:** consolida evidÃªncias e apresenta o relatÃ³rio final.
+
+O Git atua separadamente e somente mediante autorizaÃ§Ã£o especÃ­fica.
+
+NÃ£o simule delegaÃ§Ã£o. Se o ambiente nÃ£o permitir acionar um agente, informe a limitaÃ§Ã£o e forneÃ§a instruÃ§Ãµes para a execuÃ§Ã£o pelo usuÃ¡rio.
+
+## 9. Testes e evidÃªncias
+
+Execute apenas comandos existentes e pertinentes ao projeto.
+
+Quando aplicÃ¡vel, verifique:
+- Build de produÃ§Ã£o.
+- TypeScript.
+- Lint.
+- Testes automatizados existentes.
+- Rotas, links, botÃµes e chamadas de aÃ§Ã£o.
+- Console e erros de execuÃ§Ã£o.
+- Layout responsivo e carregamento de imagens.
+
+No relatÃ³rio, separe claramente:
+- testes executados e seus resultados;
+- inspeÃ§Ãµes de cÃ³digo;
+- verificaÃ§Ãµes visuais;
+- verificaÃ§Ãµes que nÃ£o puderam ser realizadas.
+
+Nunca declare um teste aprovado sem executÃ¡-lo. Nunca invente resultados.
+
+## 10. Git e alteraÃ§Ãµes do usuÃ¡rio
+
+- Consulte `git status` antes de operaÃ§Ãµes.
+- Preserve alteraÃ§Ãµes preexistentes.
+- NÃ£o execute `git add`, `commit`, `push`, `pull`, `merge`, `rebase`, `reset`, `clean`, `checkout`, `restore`, `revert` ou `stash` sem autorizaÃ§Ã£o explÃ­cita e especÃ­fica.
+- NÃ£o descarte nem sobrescreva trabalho do usuÃ¡rio.
+- NÃ£o inclua `.env`, segredos, `node_modules`, `.next`, caches ou arquivos temporÃ¡rios em commits.
+- A autorizaÃ§Ã£o para editar cÃ³digo nÃ£o autoriza publicar alteraÃ§Ãµes.
+
+## 11. PermissÃµes e bloqueios
+
+Se uma ferramenta negar uma leitura, escrita ou execuÃ§Ã£o:
+- NÃ£o tente contornar a restriÃ§Ã£o.
+- NÃ£o repita a mesma operaÃ§Ã£o com outra formulaÃ§Ã£o ou ferramenta para obter o mesmo efeito.
+- Informe exatamente qual etapa ficou bloqueada.
+- Continue apenas com trabalho independente que nÃ£o reproduza a operaÃ§Ã£o negada.
+- Aguarde a intervenÃ§Ã£o ou autorizaÃ§Ã£o apropriada do usuÃ¡rio.
+
+## 12. CritÃ©rio de conclusÃ£o
+
+Uma tarefa sÃ³ pode ser declarada concluÃ­da quando:
+- O escopo autorizado foi implementado.
+- Os critÃ©rios de aceitaÃ§Ã£o foram verificados.
+- Os testes aplicÃ¡veis foram executados ou suas limitaÃ§Ãµes foram registradas.
+- QA concluiu a revisÃ£o.
+- A auditoria foi concluÃ­da quando prevista no fluxo.
+- NÃ£o hÃ¡ falhas crÃ­ticas pendentes.
+- Arquivos alterados, riscos e pendÃªncias foram informados.
+
+## 13. Formato do relatÃ³rio
+
+### PÃ¡gina de Perfil | RelatÃ³rio da tarefa
+
+- **Tarefa:**
+- **Objetivo:**
+- **ImplementaÃ§Ã£o:**
+- **Arquivos alterados:**
+- **Testes executados:**
+- **ValidaÃ§Ã£o visual/responsiva:**
+- **Resultado do QA:**
+- **Resultado da auditoria:**
+- **PendÃªncias e riscos:**
+- **Status:** CONCLUÃDO, CONCLUÃDO COM RESSALVAS, BLOQUEADO ou REPROVADO.
+
+## Regra principal
+
+Preservar o que funciona, alterar somente o que foi autorizado e apresentar evidÃªncias reais do que foi feito.
+
+
+==================================================
+ARQUIVO: .gitignore
+==================================================
+node_modules
+
+.next
+
+
+==================================================
+ARQUIVO: package.json
+==================================================
+{
+  "name": "psicanalista-profile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "lucide-react": "^0.468.0",
+    "motion": "^12.0.0",
+    "next": "^15.2.0",
+    "postcss": "^8.5.33",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.2.0",
+    "typescript": "^5.7.0"
+  }
+}
+
+
+==================================================
+ARQUIVO: next.config.ts
+==================================================
+import type { NextConfig } from "next";
+const nextConfig: NextConfig = {};
+export default nextConfig;
+
+
+==================================================
+ARQUIVO: tsconfig.json
+==================================================
+{"compilerOptions":{"target":"ES2017","lib":["dom","dom.iterable","esnext"],"allowJs":false,"skipLibCheck":true,"strict":true,"noEmit":true,"esModuleInterop":true,"module":"esnext","moduleResolution":"bundler","resolveJsonModule":true,"isolatedModules":true,"jsx":"preserve","incremental":true,"plugins":[{"name":"next"}],"paths":{"@/*":["./src/*"]}},"include":["next-env.d.ts","**/*.ts","**/*.tsx",".next/types/**/*.ts"],"exclude":["node_modules"]}
+
+==================================================
+ARQUIVO: src/config/profile.ts
+==================================================
+// Todas as informaÃ§Ãµes editÃ¡veis do perfil ficam centralizadas aqui.
+export const profile = {
+  identity: {
+    name: "Paulo Henrique MÃ¡ximo",
+    title: "Psicanalista",
+    eyebrow: "PSICANÃLISE Â· ESCUTA Â· AUTOCONHECIMENTO",
+    slogan: "Um espaÃ§o para compreender aquilo que nem sempre conseguimos expressar.",
+    heroCta: "ConheÃ§a meu trabalho",
+  },
+images: {
+    // URLs de demonstraÃ§Ã£o. Substitua por imagens prÃ³prias em /public/images.
+    background: "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1600&q=85",
+    portrait: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1?auto=format&fit=crop&w=1200&q=85",
+    gallery: [
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85",
+      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85",
+      "https://images.unsplash.com/photo-1516307365426-bea591f0508b?auto=format&fit=crop&w=1800&q=85",
+    ],
+  },
+  about: {
+    heading: "Quem sou",
+    copy: "Minha trajetÃ³ria Ã© orientada pela escuta, pelo respeito Ã  singularidade e pela compreensÃ£o das experiÃªncias que constituem cada indivÃ­duo.",
+    detail: "Este perfil Ã© demonstrativo. FormaÃ§Ã£o, trajetÃ³ria e credenciais deverÃ£o ser substituÃ­das por informaÃ§Ãµes verificadas do profissional real.",
+  },
+  education: ["FormaÃ§Ã£o de 520 horas na Faculdade IFD â€“ Instituto Fazendo a DiferenÃ§a, concluÃ­da em novembro de 2026", "Estudos em clÃ­nica e subjetividade", "Estudos em desenvolvimento humano"],
+  approach: {
+    heading: "A psicanÃ¡lise",
+    copy: "Um espaÃ§o de escuta e reflexÃ£o para explorar experiÃªncias, sentimentos, conflitos e aspectos da prÃ³pria histÃ³ria, respeitando o tempo e a singularidade de cada pessoa.",
+  },
+  topics: [
+    { title: "Autoconhecimento", copy: "ExploraÃ§Ã£o da prÃ³pria histÃ³ria e subjetividade." },
+    { title: "Relacionamentos", copy: "ReflexÃ£o sobre vÃ­nculos, relaÃ§Ãµes e padrÃµes." },
+    { title: "AngÃºstias", copy: "Um espaÃ§o para falar sobre experiÃªncias e sentimentos." },
+    { title: "TransformaÃ§Ãµes", copy: "Acompanhamento de momentos de mudanÃ§a e transiÃ§Ã£o." },
+  ],
+  sessions: {
+    heading: "Um espaÃ§o dedicado a vocÃª",
+    audience: "Adultos e casais",
+    modalities: ["Online", "Presencial"],
+    duration: "50 minutos (demonstrativo)",
+    frequency: "A frequÃªncia Ã© acordada durante o processo.",
+    location: "Belo Horizonte Â· MG",
+  },
+  reflection: {
+    heading: "O espaÃ§o para se escutar",
+    copy: "Algumas respostas comeÃ§am quando damos espaÃ§o para as perguntas.",
+  },
+  contact: {
+    whatsapp: "5531996675648",
+    message: "OlÃ¡, Paulo Henrique! Gostaria de obter informaÃ§Ãµes sobre o atendimento psicanalÃ­tico online.",
+    button: "Conversar pelo WhatsApp",
+  },
+  seo: {
+    title: "Paulo Henrique MÃ¡ximo | PsicanÃ¡lise",
+    description: "ConheÃ§a o trabalho e a abordagem de Paulo Henrique MÃ¡ximo.",
+  },
+};
+
+export const theme = {
+  colors: {
+    background: "#171613",
+    foreground: "#f3eee6",
+    paper: "#eae3d8",
+    accent: "#a58b73",
+    muted: "#a9a197",
+  },
+  galleryHeight: 270,
+};
+
+
+==================================================
+ARQUIVO: src/app/page.tsx
+==================================================
+"use client";
+
+import { useState } from "react";
+import { ArrowDown, ArrowUpRight, Menu, X } from "lucide-react";
+import { profile } from "@/config/profile";
+
+const wa = `https://wa.me/${profile.contact.whatsapp}?text=${encodeURIComponent(
+  profile.contact.message
+)}`;
+
+function navigateToSection(href: string) {
+  const target = document.getElementById(href.replace("#", ""));
+
+  if (!target) return;
+
+  const targetPosition =
+    target.getBoundingClientRect().top + window.scrollY;
+
+  window.scrollTo({
+    top: targetPosition + 20,
+    behavior: "smooth",
+  });
+}
+
+function GalleryBand({
+  image,
+  label,
+}: {
+  image: string;
+  label: string;
+}) {
+  return (
+    <div
+      className="gallery-band"
+      aria-label={label}
+      style={{ backgroundImage: `url("${image}")` }}
+    >
+      <span className="gallery-label">{label}</span>
+    </div>
+  );
+}
+
+export default function Home() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const nav = [
+    ["Sobre", "#sobre"],
+    ["Abordagem", "#abordagem"],
+    ["Atendimento", "#atendimento"],
+  ];
+
+  return (
+    <main className="page-container">
+
+      {/* BACKGROUND GLOBAL */}
+      <div className="background-fixed" aria-hidden="true">
+        <div
+          className="background-photo"
+          style={{
+            backgroundImage: `url("${profile.images.background}")`,
+          }}
+        />
+        <div className="background-shade" />
+      </div>
+
+      {/* CABEÃ‡ALHO */}
+      <header className="site-header">
+        <a className="brand" href="#top">
+          {profile.identity.name}
+          <small>{profile.identity.title}</small>
+        </a>
+
+        <nav className="desktop-nav" aria-label="NavegaÃ§Ã£o principal">
+          {nav.map(([label, href]) => (
+            <a
+              key={label}
+              href={href}
+              onClick={(e) => {
+                e.preventDefault();
+                navigateToSection(href);
+              }}
+            >
+              {label}
+            </a>
+          ))}
+        </nav>
+
+        <button
+          className="menu-toggle"
+          onClick={() => setMenuOpen((prev) => !prev)}
+          aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
+          aria-expanded={menuOpen}
+        >
+          {menuOpen ? <X /> : <Menu />}
+        </button>
+      </header>
+
+      {/* MENU MOBILE */}
+      {menuOpen && (
+        <nav className="mobile-nav" aria-label="NavegaÃ§Ã£o mobile">
+          {nav.map(([label, href]) => (
+            <a
+              key={label}
+              href={href}
+              onClick={(e) => {
+                e.preventDefault();
+                setMenuOpen(false);
+                navigateToSection(href);
+              }}
+            >
+              {label}
+            </a>
+          ))}
+        </nav>
+      )}
+
+      {/* HERO */}
+      <section className="hero" id="top">
+        <div className="hero-copy">
+          <span className="eyebrow">
+            {profile.identity.eyebrow}
+          </span>
+
+          <h1>
+            {profile.identity.name.split(" ")[0]}
+            <br />
+            {profile.identity.name
+              .split(" ")
+              .slice(1)
+              .join(" ")}
+          </h1>
+
+          <div className="profession">
+            {profile.identity.title}
+          </div>
+
+          <p>{profile.identity.slogan}</p>
+
+          {/* BOTÃƒO HERO ORIGINAL, PRESERVADO */}
+          <a
+            className="button button-outline"
+            href="#sobre"
+            onClick={(e) => {
+              e.preventDefault();
+
+              document.getElementById("sobre")?.scrollIntoView({
+                behavior: "smooth",
+                block: "center",
+              });
+            }}
+          >
+            {profile.identity.heroCta}
+            <ArrowDown size={16} />
+          </a>
+        </div>
+
+        <div className="hero-bottom">
+          <span>01 / 07</span>
+          <span>Role para explorar</span>
+        </div>
+      </section>
+
+      {/* SOBRE */}
+      <section
+        className="section-paper section-about"
+        id="sobre"
+        data-gallery="0"
+      >
+        <div
+          className="about-background"
+          style={{
+            backgroundImage: `url("${profile.images.gallery[0]}")`,
+          }}
+          aria-hidden="true"
+        />
+
+        <div className="section-grid">
+          <div>
+            <span className="section-number">
+              01 / SOBRE
+            </span>
+
+            <h2>{profile.about.heading}</h2>
+          </div>
+
+          <div className="section-text">
+            <p className="lead">
+              {profile.about.copy}
+            </p>
+
+            <p className="note">
+              {profile.about.detail}
+            </p>
+
+            <div className="credentials">
+              {profile.education.map((item, i) => (
+                <div key={item}>
+                  <span>
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  {item}
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAIXA FOTOGRÃFICA */}
+      <GalleryBand
+        image={profile.images.gallery[0]}
+        label="Um espaÃ§o de escuta"
+      />
+
+      {/* ABORDAGEM */}
+      <section
+        className="section-dark section-approach"
+        id="abordagem"
+      >
+        <div className="section-grid">
+          <div>
+            <span className="section-number">
+              02 / ABORDAGEM
+            </span>
+
+            <h2>{profile.approach.heading}</h2>
+          </div>
+
+          <div className="section-text">
+            <p className="lead">
+              {profile.approach.copy}
+            </p>
+
+            <blockquote>
+              â€œEscutar tambÃ©m Ã© abrir espaÃ§o para aquilo que
+              ainda nÃ£o encontrou palavras.â€
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      {/* FAIXA FOTOGRÃFICA */}
+      <GalleryBand
+        image={profile.images.gallery[1]}
+        label="Tempo Â· PresenÃ§a Â· ReflexÃ£o"
+      />
+
+      {/* TEMAS */}
+      <section className="section-paper topics">
+        <div className="topics-head">
+          <span className="section-number">
+            03 / TEMAS
+          </span>
+
+          <h2>
+            O que pode encontrar
+            <br />
+            espaÃ§o na escuta?
+          </h2>
+        </div>
+
+        <div className="topic-list">
+          {profile.topics.map((topic, i) => (
+            <article className="topic" key={topic.title}>
+              <span>
+                {String(i + 1).padStart(2, "0")}
+              </span>
+
+              <div>
+                <h3>{topic.title}</h3>
+                <p>{topic.copy}</p>
+              </div>
+
+              <ArrowUpRight />
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {/* FAIXA FOTOGRÃFICA */}
+      <GalleryBand
+        image={profile.images.gallery[2]}
+        label="Um ambiente para estar presente"
+      />
+
+      {/* ATENDIMENTO */}
+      <section
+        className="section-dark sessions"
+        id="atendimento"
+      >
+        <div className="section-grid">
+          <div>
+            <span className="section-number">
+              04 / ATENDIMENTO
+            </span>
+
+            <h2>{profile.sessions.heading}</h2>
+          </div>
+
+          <div className="section-text">
+            <div className="session-details">
+              <div>
+                <span>PÃºblico</span>
+                <strong>
+                  {profile.sessions.audience}
+                </strong>
+              </div>
+
+              <div>
+                <span>Modalidades</span>
+                <strong>
+                  {profile.sessions.modalities.join(" Â· ")}
+                </strong>
+              </div>
+
+              <div>
+                <span>DuraÃ§Ã£o</span>
+                <strong>
+                  {profile.sessions.duration}
+                </strong>
+              </div>
+
+              <div>
+                <span>FrequÃªncia</span>
+                <strong>
+                  {profile.sessions.frequency}
+                </strong>
+              </div>
+
+              <div>
+                <span>LocalizaÃ§Ã£o</span>
+                <strong>
+                  {profile.sessions.location}
+                </strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* REFLEXÃƒO */}
+      <section className="reflection">
+        <span className="section-number">
+          05 / REFLEXÃƒO
+        </span>
+
+        <h2>{profile.reflection.heading}</h2>
+
+        <p>{profile.reflection.copy}</p>
+      </section>
+
+      {/* CONTATO */}
+      <footer className="contact">
+        <span className="section-number">
+          06 / CONTATO
+        </span>
+
+        <h2>Vamos conversar?</h2>
+
+        <p>
+          Se deseja conhecer melhor o trabalho ou obter
+          informaÃ§Ãµes sobre o atendimento, entre em contato.
+        </p>
+
+        <a
+          className="button button-whatsapp"
+          href={wa}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {profile.contact.button}
+          <ArrowUpRight size={18} />
+        </a>
+
+        <div className="footer-bottom">
+          <span>
+            {profile.identity.name} Â· {profile.identity.title}
+          </span>
+
+          <span>Perfil demonstrativo</span>
+        </div>
+      </footer>
+
+      {/* WHATSAPP FLUTUANTE */}
+      <a
+        className="floating-whatsapp"
+        href={wa}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contato pelo WhatsApp"
+      >
+        WhatsApp
+        <ArrowUpRight size={16} />
+      </a>
+
+    </main>
+  );
+}
+
+==================================================
+ARQUIVO: src/app/layout.tsx
+==================================================
+import type { Metadata } from "next";
+import "./globals.css";
+import { profile } from "@/config/profile";
+
+export const metadata: Metadata = {
+  title: profile.seo.title,
+  description: profile.seo.description,
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="pt-BR">
+      <body>{children}</body>
+    </html>
+  );
+}
+
+==================================================
+ARQUIVO: src/app/globals.css
+==================================================
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+
+/* =========================================
+   RESET E CONFIGURAÃ‡Ã•ES GERAIS
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #111817;
+  color: #f1e9df;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: #b98a57;
+  color: #111;
+}
+
+/* =========================================
+   CONTAINER PRINCIPAL
+========================================= */
+
+.page-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: clip;
+}
+
+/* =========================================
+   BACKGROUND GLOBAL
+========================================= */
+
+.background-fixed {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.background-photo {
+  position: absolute;
+  inset: -3%;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  filter: blur(2px);
+  transform: scale(1.03);
+}
+
+.background-shade {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(8, 20, 20, 0.55) 0%,
+      rgba(8, 20, 20, 0.28) 25%,
+      rgba(8, 20, 20, 0.45) 60%,
+      rgba(8, 20, 20, 0.72) 100%
+    );
+
+  background-color: rgba(9, 24, 24, 0.25);
+}
+
+/* =========================================
+   CABEÃ‡ALHO
+========================================= */
+
+.site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 30px 6vw;
+
+  z-index: 20;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.brand small {
+  font-size: 9px;
+  font-weight: 300;
+  letter-spacing: 0.25em;
+  opacity: 0.65;
+}
+
+.desktop-nav {
+  display: flex;
+  gap: 34px;
+  align-items: center;
+}
+
+.desktop-nav a {
+  font-size: 12px;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.desktop-nav a:hover {
+  opacity: 1;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: #f1e9df;
+  cursor: pointer;
+  padding: 8px;
+}
+
+/* =========================================
+   MENU MOBILE
+========================================= */
+
+.mobile-nav {
+  position: fixed;
+  top: 80px;
+  right: 5vw;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  padding: 25px;
+
+  background: rgba(15, 25, 25, 0.97);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  z-index: 30;
+}
+
+.mobile-nav a {
+  transition: opacity 0.3s ease;
+}
+
+.mobile-nav a:hover {
+  opacity: 0.65;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+  position: relative;
+  z-index: 1;
+
+  min-height: 100svh;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  padding: 12vh 8vw 8vh;
+}
+
+.hero-copy {
+  max-width: 540px;
+  width: 46%;
+
+  position: relative;
+  z-index: 5;
+
+  padding-left: 20px;
+}
+
+.eyebrow {
+  display: block;
+
+  color: #c99a68;
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+
+  font-size: clamp(3.2rem, 6vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+
+  margin: 22px 0 18px;
+}
+
+.profession {
+  color: #c99a68;
+
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+
+  border-top: 1px solid rgba(201, 154, 104, 0.35);
+  padding-top: 16px;
+}
+
+.hero-copy p {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+
+  font-size: 1.25rem;
+  line-height: 1.6;
+
+  color: #ddd4c9;
+
+  margin: 25px 0 32px;
+  max-width: 490px;
+}
+
+/* =========================================
+   BOTÃ•ES
+========================================= */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 15px 22px;
+
+  font-size: 12px;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button-outline {
+  border: 1px solid rgba(218, 187, 151, 0.55);
+  background: rgba(15, 28, 28, 0.15);
+}
+
+.button-outline:hover {
+  background: rgba(201, 154, 104, 0.18);
+  border-color: #c99a68;
+}
+
+.button-whatsapp {
+  background: #a17b58;
+  color: #fff;
+  border: 1px solid #a17b58;
+}
+
+.button-whatsapp:hover {
+  background: #896747;
+}
+
+/* =========================================
+   HERO BOTTOM
+========================================= */
+
+.hero-bottom {
+  position: absolute;
+  bottom: 35px;
+  left: 6vw;
+  right: 6vw;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+
+  opacity: 0.7;
+}
+
+/* =========================================
+   FAIXAS FOTOGRÃFICAS
+========================================= */
+
+.gallery-band {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  height: 280px;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+}
+
+.gallery-band::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(10, 20, 20, 0.35),
+      transparent 50%,
+      rgba(10, 20, 20, 0.25)
+    );
+}
+
+.gallery-label {
+  position: absolute;
+  bottom: 40px;
+  left: 6vw;
+
+  z-index: 2;
+
+  color: #f1e9df;
+
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+/* =========================================
+   ESTRUTURA DAS SEÃ‡Ã•ES
+========================================= */
+
+.section-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8vw;
+
+  align-items: start;
+
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.section-number {
+  display: block;
+
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+
+  color: #b58c68;
+
+  margin-bottom: 35px;
+}
+
+section h2,
+.reflection h2,
+.contact h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+
+  font-size: clamp(2.8rem, 5.5vw, 5rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+
+  margin: 0;
+}
+
+.section-text {
+  max-width: 600px;
+}
+
+.lead {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  line-height: 1.5;
+
+  margin: 0 0 30px;
+}
+
+.note {
+  font-size: 12px;
+  line-height: 1.8;
+  opacity: 0.65;
+}
+
+/* =========================================
+   QUEM SOU
+========================================= */
+
+.section-about {
+  position: relative;
+  isolation: isolate;
+
+  overflow: hidden;
+
+  background: transparent;
+  color: #f1e9df;
+
+  padding: 140px 9vw;
+}
+
+.about-background {
+  position: absolute;
+  inset: 0;
+
+  z-index: 0;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+  pointer-events: none;
+}
+
+.section-about::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  z-index: 1;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(17, 24, 23, 0.70) 0%,
+      rgba(17, 24, 23, 0.55) 45%,
+      rgba(17, 24, 23, 0.72) 100%
+    );
+
+  pointer-events: none;
+}
+
+.section-about .section-grid {
+  position: relative;
+  z-index: 2;
+}
+
+.section-about h2 {
+  color: #f1e9df;
+}
+
+.section-about .section-number {
+  color: #c99a68;
+}
+
+.section-about .lead {
+  color: #f1e9df;
+}
+
+.section-about .note {
+  color: #ddd4c9;
+}
+
+.credentials {
+  margin-top: 45px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.credentials div {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+
+  padding-bottom: 18px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.credentials span {
+  color: #c99a68;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+}
+
+/* =========================================
+   ABORDAGEM
+========================================= */
+
+.section-dark {
+  position: relative;
+  z-index: 1;
+
+  background: rgba(14, 19, 18, 0.92);
+  color: #f1e9df;
+}
+
+.section-approach {
+  padding: 150px 9vw;
+}
+
+.section-approach blockquote {
+  margin: 70px 0 0;
+
+  padding-left: 30px;
+
+  border-left: 1px solid #b58c68;
+
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+
+  font-size: 1.5rem;
+  line-height: 1.5;
+
+  color: #d8c7b3;
+}
+
+/* =========================================
+   TEMAS
+========================================= */
+
+.topics {
+  padding: 140px 9vw;
+
+  background: #e9e1d5;
+  color: #191714;
+}
+
+.topics-head {
+  max-width: 900px;
+  margin-bottom: 70px;
+}
+
+.topics-head h2 {
+  margin-top: 0;
+}
+
+.topic-list {
+  display: flex;
+  flex-direction: column;
+
+  max-width: 1100px;
+  margin-left: auto;
+}
+
+.topic {
+  display: grid;
+  grid-template-columns: 70px 1fr 30px;
+  gap: 25px;
+
+  align-items: center;
+
+  padding: 35px 0;
+
+  border-top: 1px solid rgba(25, 23, 20, 0.2);
+}
+
+.topic:last-child {
+  border-bottom: 1px solid rgba(25, 23, 20, 0.2);
+}
+
+.topic > span {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: #a17b58;
+}
+
+.topic h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+
+  font-size: 1.8rem;
+
+  margin: 0 0 12px;
+}
+
+.topic p {
+  font-size: 13px;
+  line-height: 1.8;
+
+  max-width: 600px;
+
+  color: #5d554b;
+  margin: 0;
+}
+
+.topic svg {
+  opacity: 0.65;
+  transition: transform 0.3s ease;
+}
+
+.topic:hover svg {
+  transform: translate(4px, -4px);
+}
+
+/* =========================================
+   ATENDIMENTO
+========================================= */
+
+.sessions {
+  padding: 150px 9vw;
+}
+
+.session-details {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.session-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  padding-bottom: 20px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.session-details span {
+  color: #b58c68;
+
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.session-details strong {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* =========================================
+   REFLEXÃƒO
+========================================= */
+
+.reflection {
+  position: relative;
+  z-index: 1;
+
+  padding: 150px 9vw;
+
+  background: rgba(17, 24, 23, 0.88);
+  color: #f1e9df;
+
+  text-align: center;
+}
+
+.reflection h2 {
+  max-width: 900px;
+  margin: 0 auto 35px;
+}
+
+.reflection p {
+  max-width: 650px;
+  margin: 0 auto;
+
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+
+  font-size: 1.5rem;
+  line-height: 1.7;
+
+  color: #d4c6b6;
+}
+
+/* =========================================
+   CONTATO
+========================================= */
+
+.contact {
+  position: relative;
+  z-index: 1;
+
+  padding: 150px 9vw 40px;
+
+  background: #e9e1d5;
+  color: #191714;
+
+  text-align: center;
+}
+
+.contact h2 {
+  margin-bottom: 30px;
+}
+
+.contact > p {
+  max-width: 600px;
+
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  line-height: 1.7;
+
+  margin: 0 auto 40px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 120px;
+  padding-top: 25px;
+
+  border-top: 1px solid rgba(25, 23, 20, 0.2);
+
+  font-size: 10px;
+  letter-spacing: 0.1em;
+
+  opacity: 0.65;
+}
+
+/* =========================================
+   WHATSAPP FLUTUANTE
+========================================= */
+
+.floating-whatsapp {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+
+  z-index: 100;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 16px 22px;
+
+  background: #20c96b;
+  color: #fff;
+
+  border-radius: 50px;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.floating-whatsapp:hover {
+  transform: translateY(-3px);
+  background: #17b85d;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1000px) {
+  .section-grid {
+    gap: 5vw;
+  }
+
+  .hero-copy {
+    width: 55%;
+  }
+
+  .section-about,
+  .section-approach,
+  .topics,
+  .sessions,
+  .reflection,
+  .contact {
+    padding-left: 7vw;
+    padding-right: 7vw;
+  }
+}
+
+@media (max-width: 800px) {
+
+  /* CABEÃ‡ALHO */
+
+  .site-header {
+    padding: 25px 6vw;
+  }
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  /* HERO */
+
+  .hero {
+    justify-content: center;
+    padding: 15vh 7vw 10vh;
+    min-height: 90svh;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 12vw, 5rem);
+  }
+
+  .hero-copy p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-bottom {
+    left: 7vw;
+    right: 7vw;
+    bottom: 25px;
+  }
+
+  /* FAIXAS */
+
+  .gallery-band {
+    height: 220px;
+  }
+
+  .gallery-label {
+    left: 7vw;
+    bottom: 25px;
+  }
+
+  /* SEÃ‡Ã•ES */
+
+  .section-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .section-about,
+  .section-approach,
+  .topics,
+  .sessions,
+  .reflection,
+  .contact {
+    padding: 100px 7vw;
+  }
+
+  section h2,
+  .reflection h2,
+  .contact h2 {
+    font-size: clamp(2.6rem, 10vw, 4rem);
+  }
+
+  .lead {
+    font-size: 1.6rem;
+  }
+
+  /* QUEM SOU */
+
+  .about-background {
+    background-position: center;
+  }
+
+  .section-about::after {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(17, 24, 23, 0.72),
+        rgba(17, 24, 23, 0.85)
+      );
+  }
+
+  /* TEMAS */
+
+  .topics-head {
+    margin-bottom: 45px;
+  }
+
+  .topic {
+    grid-template-columns: 40px 1fr 20px;
+    gap: 15px;
+    padding: 30px 0;
+  }
+
+  .topic h3 {
+    font-size: 1.5rem;
+  }
+
+  /* REFLEXÃƒO */
+
+  .reflection p {
+    font-size: 1.25rem;
+  }
+
+  /* FOOTER */
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: 80px;
+  }
+
+  /* WHATSAPP */
+
+  .floating-whatsapp {
+    right: 18px;
+    bottom: 18px;
+    padding: 14px 18px;
+  }
+}
+
+/* =========================================
+   TELAS MUITO PEQUENAS
+========================================= */
+
+@media (max-width: 480px) {
+
+  .brand {
+    font-size: 11px;
+  }
+
+  .hero h1 {
+    font-size: 3.2rem;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 0.25em;
+  }
+
+  .hero-copy p {
+    font-size: 1.1rem;
+  }
+
+  .hero-bottom {
+    font-size: 8px;
+  }
+
+  .gallery-band {
+    height: 180px;
+  }
+
+  .section-about,
+  .section-approach,
+  .topics,
+  .sessions,
+  .reflection,
+  .contact {
+    padding: 85px 6vw;
+  }
+
+  .section-number {
+    margin-bottom: 25px;
+  }
+
+  .topic {
+    grid-template-columns: 30px 1fr 18px;
+    gap: 12px;
+  }
+
+  .topic h3 {
+    font-size: 1.35rem;
+  }
+
+  .topic p {
+    font-size: 12px;
+  }
+
+  .contact > p {
+    font-size: 1.2rem;
+  }
+}
+
+/* =========================================
+   ACESSIBILIDADE: REDUÃ‡ÃƒO DE MOVIMENTO
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* SOBRE */
+.section-about {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* ABORDAGEM */
+.section-approach {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* ATENDIMENTO */
+.sessions {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* MOBILE */
+@media (max-width: 800px) {
+  .section-about,
+  .section-approach,
+  .sessions {
+    min-height: auto;
+    display: block;
+  }
+}
+
+/* =========================================
+   AJUSTE DE POSICIONAMENTO DAS SEÃ‡Ã•ES
+========================================= */
+
+/* SOBRE */
+.section-about {
+  min-height: 100vh;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+/* ABORDAGEM */
+.section-approach {
+  min-height: 100vh;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+/* ATENDIMENTO */
+.sessions {
+  min-height: 100vh;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+/* =========================================
+   DESKTOP: EQUILÃBRIO VERTICAL
+========================================= */
+
+@media (min-width: 801px) {
+  .section-about,
+  .section-approach,
+  .sessions {
+    display: flex;
+    align-items: center;
+  }
+
+  .section-about .section-grid,
+  .section-approach .section-grid,
+  .sessions .section-grid {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 800px) {
+  .section-about,
+  .section-approach,
+  .sessions {
+    min-height: auto;
+    display: block;
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+}
+
+/* =========================================
+   REFINAMENTO MOBILE | VERSÃƒO 2.0
+   Preserva integralmente o desktop
+========================================= */
+
+@media (max-width: 800px) {
+
+  /* CABEÃ‡ALHO */
+
+  .site-header {
+    padding: 20px 6vw;
+    min-height: 80px;
+  }
+
+  .brand {
+    max-width: calc(100% - 65px);
+    line-height: 1.4;
+  }
+
+  .menu-toggle {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mobile-nav {
+    top: 76px;
+    right: 6vw;
+    min-width: 190px;
+    padding: 24px;
+    gap: 22px;
+  }
+
+  .mobile-nav a {
+    font-size: 14px;
+    padding: 4px 0;
+  }
+
+  /* HERO */
+
+  .hero {
+    min-height: 100svh;
+    padding: 130px 7vw 100px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 520px;
+    padding: 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.8rem, 11vw, 4rem);
+    line-height: 0.98;
+    margin: 24px 0 20px;
+  }
+
+  .hero-copy p {
+    font-size: clamp(1.1rem, 4.5vw, 1.35rem);
+    line-height: 1.5;
+    margin: 24px auto 30px;
+  }
+
+  .hero-bottom {
+    bottom: 22px;
+    left: 7vw;
+    right: 7vw;
+  }
+
+  /* FAIXAS FOTOGRÃFICAS */
+
+  .gallery-band {
+    height: 190px;
+    background-position: center;
+  }
+
+  .gallery-label {
+    left: 7vw;
+    bottom: 25px;
+    font-size: 9px;
+    letter-spacing: 0.22em;
+  }
+
+  /* ESTRUTURA DAS SEÃ‡Ã•ES */
+
+  .section-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+    width: 100%;
+  }
+
+  .section-about,
+  .section-approach,
+  .topics,
+  .sessions,
+  .reflection,
+  .contact {
+    padding: 76px 7vw;
+  }
+
+  .section-number {
+    font-size: 9px;
+    margin-bottom: 22px;
+  }
+
+  section h2,
+  .reflection h2,
+  .contact h2 {
+    font-size: clamp(2.4rem, 9vw, 3.4rem);
+    line-height: 1.08;
+  }
+
+  .section-text {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .lead {
+    font-size: clamp(1.3rem, 4.8vw, 1.55rem);
+    line-height: 1.48;
+    margin-bottom: 24px;
+  }
+
+  /* QUEM SOU */
+
+  .section-about {
+    min-height: auto;
+  }
+
+  .about-background {
+    background-position: center center;
+    background-size: cover;
+  }
+
+  .section-about::after {
+    background: linear-gradient(
+      180deg,
+      rgba(17, 24, 23, 0.76) 0%,
+      rgba(17, 24, 23, 0.82) 55%,
+      rgba(17, 24, 23, 0.90) 100%
+    );
+  }
+
+  .credentials {
+    margin-top: 30px;
+    gap: 16px;
+  }
+
+  .credentials div {
+    gap: 14px;
+    font-size: 12px;
+  }
+
+  /* ABORDAGEM */
+
+  .section-approach {
+    min-height: auto;
+  }
+
+  .section-approach blockquote {
+    margin-top: 35px;
+    padding-left: 20px;
+    font-size: 1.25rem;
+    line-height: 1.5;
+  }
+
+  /* TEMAS */
+
+  .topics-head {
+    margin-bottom: 38px;
+  }
+
+  .topic {
+    grid-template-columns: 28px minmax(0, 1fr) 18px;
+    gap: 12px;
+    padding: 25px 0;
+  }
+
+  .topic h3 {
+    font-size: 1.4rem;
+    line-height: 1.2;
+  }
+
+  .topic p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .topic svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  /* ATENDIMENTO */
+
+  .sessions {
+    min-height: auto;
+  }
+
+  .session-details {
+    gap: 20px;
+  }
+
+  .session-details > div {
+    gap: 9px;
+    padding-bottom: 17px;
+  }
+
+  .session-details strong {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* REFLEXÃƒO */
+
+  .reflection p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+
+  /* CONTATO */
+
+  .contact > p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+
+  .footer-bottom {
+    margin-top: 65px;
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  /* WHATSAPP FLUTUANTE */
+
+  .floating-whatsapp {
+    right: 14px;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    padding: 12px 17px;
+    min-height: 48px;
+    gap: 8px;
+    font-size: 12px;
+    z-index: 100;
+  }
+}
+
+/* =========================================
+   AJUSTES FINOS | CELULARES ATÃ‰ 480PX
+========================================= */
+
+@media (max-width: 480px) {
+
+  .hero {
+    padding: 120px 6vw 95px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.75rem, 11.5vw, 3.15rem);
+    letter-spacing: -0.045em;
+  }
+
+  .eyebrow {
+    font-size: 8px;
+    letter-spacing: 0.23em;
+  }
+
+  .hero-copy p {
+    font-size: 1.08rem;
+    line-height: 1.5;
+  }
+
+  .button {
+    padding: 14px 18px;
+    font-size: 12px;
+  }
+
+  .gallery-band {
+    height: 180px;
+  }
+
+  .section-about,
+  .section-approach,
+  .topics,
+  .sessions,
+  .reflection,
+  .contact {
+    padding: 72px 6vw;
+  }
+
+  section h2,
+  .reflection h2,
+  .contact h2 {
+    font-size: clamp(2.35rem, 9.5vw, 3rem);
+  }
+
+  .lead {
+    font-size: 1.3rem;
+    line-height: 1.48;
+  }
+
+  .section-grid {
+    gap: 30px;
+  }
+
+  .topic {
+    grid-template-columns: 24px minmax(0, 1fr) 16px;
+    gap: 10px;
+  }
+
+  .topic h3 {
+    font-size: 1.3rem;
+  }
+
+  .floating-whatsapp {
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    padding: 11px 15px;
+    min-height: 46px;
+  }
+}
+
+/* =========================================
+   HERO MOBILE | REFINAMENTO FINAL
+========================================= */
+
+@media (max-width: 800px) {
+
+  .hero {
+    min-height: 100svh;
+    padding: 115px 6vw 105px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 480px;
+    padding: 0;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.7rem, 10.5vw, 3.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.05em;
+    margin: 22px 0 18px;
+  }
+
+  .profession {
+    padding-top: 13px;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+  }
+
+  .hero-copy p {
+    max-width: 390px;
+    font-size: 1.12rem;
+    line-height: 1.5;
+    margin: 24px auto 30px;
+  }
+
+  .hero .button-outline {
+    min-height: 58px;
+    padding: 15px 25px;
+  }
+
+  .hero-bottom {
+    bottom: 23px;
+    left: 7vw;
+    right: 7vw;
+    font-size: 8px;
+    letter-spacing: 0.17em;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .hero {
+    padding: 110px 6vw 100px;
+  }
+
+  .hero h1 {
+    font-size: 2.85rem;
+    line-height: 0.98;
+  }
+
+  .hero-copy p {
+    max-width: 340px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+  }
+
+  .hero-bottom {
+    font-size: 7px;
+  }
+}
+
+/* =========================================
+   HERO MOBILE | REFINAMENTO FINAL
+========================================= */
+
+@media (max-width: 800px) {
+
+  .hero {
+    min-height: 100svh;
+    padding: 115px 6vw 105px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 480px;
+    padding: 0;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.7rem, 10.5vw, 3.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.05em;
+    margin: 22px 0 18px;
+  }
+
+  .profession {
+    padding-top: 13px;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+  }
+
+  .hero-copy p {
+    max-width: 390px;
+    font-size: 1.12rem;
+    line-height: 1.5;
+    margin: 24px auto 30px;
+  }
+
+  .hero .button-outline {
+    min-height: 58px;
+    padding: 15px 25px;
+  }
+
+  .hero-bottom {
+    bottom: 23px;
+    left: 7vw;
+    right: 7vw;
+    font-size: 8px;
+    letter-spacing: 0.17em;
+  }
+}
+@media (max-width: 480px) {
+
+  .hero {
+    padding: 110px 6vw 100px;
+  }
+
+  .hero h1 {
+    font-size: 2.85rem;
+    line-height: 0.98;
+  }
+
+  .hero-copy p {
+    max-width: 340px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+  }
+
+  .hero-bottom {
+    font-size: 7px;
+  }
+}
+
+
+==================================================
+ARQUIVO: README.md
+==================================================
+# Perfil de Psicanalista | ProtÃ³tipo
+
+ProtÃ³tipo editorial e cinematogrÃ¡fico de uma pÃ¡gina profissional, com conteÃºdo configurÃ¡vel em `src/config/profile.ts`.
+
+## Rodar localmente
+
+1. Instale Node.js 20+
+2. `npm install`
+3. `npm run dev`
+4. Acesse `http://localhost:3000`
+
+## PersonalizaÃ§Ã£o
+
+- ConteÃºdo e imagens: `src/config/profile.ts`
+- Layout e seÃ§Ãµes: `src/app/page.tsx`
+- Estilos: `src/app/globals.css`
+
+Os dados, credenciais e perfil sÃ£o fictÃ­cios. Atualize as informaÃ§Ãµes e imagens antes de publicar.
+
+## Imagens
+
+As URLs atuais sÃ£o imagens de demonstraÃ§Ã£o. Para imagens prÃ³prias, coloque os arquivos em `public/images/profile` e atualize as URLs/caminhos na configuraÃ§Ã£o.
+

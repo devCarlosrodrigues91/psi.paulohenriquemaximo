@@ -1,0 +1,53 @@
+warning: in the working copy of 'src/config/profile.ts', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/src/config/profile.ts b/src/config/profile.ts[m
+[1mindex 133fcc2..c87baef 100644[m
+[1m--- a/src/config/profile.ts[m
+[1m+++ b/src/config/profile.ts[m
+[36m@@ -7,7 +7,7 @@[m [mexport const profile = {[m
+     slogan: "Um espaço para compreender aquilo que nem sempre conseguimos expressar.",[m
+     heroCta: "Conheça meu trabalho",[m
+   },[m
+[31m-  images: {[m
+[32m+[m[32mimages: {[m
+     // URLs de demonstração. Substitua por imagens próprias em /public/images.[m
+     background: "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1600&q=85",[m
+     portrait: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1?auto=format&fit=crop&w=1200&q=85",[m
+[36m@@ -22,7 +22,7 @@[m [mexport const profile = {[m
+     copy: "Minha trajetória é orientada pela escuta, pelo respeito à singularidade e pela compreensão das experiências que constituem cada indivíduo.",[m
+     detail: "Este perfil é demonstrativo. Formação, trajetória e credenciais deverão ser substituídas por informações verificadas do profissional real.",[m
+   },[m
+[31m-  education: ["Formação demonstrativa em Psicanálise", "Estudos em clínica e subjetividade", "Estudos em desenvolvimento humano"],[m
+[32m+[m[32m  education: ["Formação de 520 horas na Faculdade IFD – Instituto Fazendo a Diferença, concluída em novembro de 2026", "Estudos em clínica e subjetividade", "Estudos em desenvolvimento humano"],[m
+   approach: {[m
+     heading: "A psicanálise",[m
+     copy: "Um espaço de escuta e reflexão para explorar experiências, sentimentos, conflitos e aspectos da própria história, respeitando o tempo e a singularidade de cada pessoa.",[m
+[36m@@ -35,24 +35,24 @@[m [mexport const profile = {[m
+   ],[m
+   sessions: {[m
+     heading: "Um espaço dedicado a você",[m
+[31m-    audience: "Adultos",[m
+[32m+[m[32m    audience: "Adultos e casais",[m
+     modalities: ["Online", "Presencial"],[m
+     duration: "50 minutos (demonstrativo)",[m
+     frequency: "A frequência é acordada durante o processo.",[m
+[31m-    location: "Belo Horizonte · MG (demonstrativo)",[m
+[32m+[m[32m    location: "Belo Horizonte · MG",[m
+   },[m
+   reflection: {[m
+     heading: "O espaço para se escutar",[m
+     copy: "Algumas respostas começam quando damos espaço para as perguntas.",[m
+   },[m
+   contact: {[m
+[31m-    whatsapp: "5531999999999",[m
+[31m-    message: "Olá, gostaria de obter informações sobre o atendimento.",[m
+[32m+[m[32m    whatsapp: "5531996675648",[m
+[32m+[m[32m    message: "Olá, Paulo Henrique! Gostaria de obter informações sobre o atendimento psicanalítico online.",[m
+     button: "Conversar pelo WhatsApp",[m
+   },[m
+   seo: {[m
+     title: "Paulo Henrique Máximo | Psicanálise",[m
+[31m-    description: "Conheça o trabalho e a abordagem de Paulo Henrique Máximo. Perfil demonstrativo.",[m
+[32m+[m[32m    description: "Conheça o trabalho e a abordagem de Paulo Henrique Máximo.",[m
+   },[m
+ };[m
+ [m
